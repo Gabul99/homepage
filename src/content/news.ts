@@ -12,7 +12,7 @@ export const newsList: News[] = [
   {
     date: "2026-07",
     description:
-      "🎉 My TIDES paper has been accepted to COLM 2026! See you in San Francisco! (Oct 5th ~ Oct 10th)",
+      "🎉 My <a href='https://arxiv.org/abs/2608.01724' target='_blank'>TIDES</a> paper has been accepted to COLM 2026! See you in San Francisco! (Oct 5th ~ Oct 10th)",
   },
   {
     date: "2026-03",
